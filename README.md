@@ -35,6 +35,7 @@ Spielarten: Klassenduell (Team Blau gegen Team Orange) und Blitzrunde. Drei Nive
 |---|---|
 | [Einstieg: Wie schnell wächst Afrika?](einstieg-exponentialfunktionen.html) | Live-Zähler Weltbevölkerung, Vermutung Äthiopien, Simulation mit Wachstumsfaktor q = 1 + p/100, linear vs. exponentiell |
 | [Wachstumsfaktor-Blitz](wachstumsfaktor-blitz.html) | Prozent → Faktor q, Zunahme/Abnahme erkennen, k · qˣ berechnen (2 Teams, Klau-Chance) |
+| [Elfmeter-Blitz: Exponentiell](exponential-elfmeter-blitz.html) | Kurze Aufgaben mit Zufallszahlen (Faktor, Wert, Startwert, Halbwertszeit, Verdopplung), Elfmeter mit Spannungs-Countdown (2 Teams) |
 | [Exponential-Elfmeterschießen](exponential-elfmeter.html) | Ergebnisse zu AB 6 Sachaufgaben eingeben, Spannungs-Countdown, Tor nur bei richtigem Ergebnis (2 Teams) |
 | [Gleichungs-Challenge](gleichungs-challenge.html) | Situation, Tabelle, Graph der passenden Gleichung f(x) = k · qˣ zuordnen (2 Gruppen gleichzeitig, Joker) |
 
