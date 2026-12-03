@@ -56,6 +56,7 @@ Spielarten: Klassenduell (Team Blau gegen Team Orange) und Blitzrunde. Drei Nive
 | Spiel | Thema |
 |---|---|
 | [Escape-Room: Der Klassenschatz](escape-room-klassenschatz.html) | Klassengemeinschaft: 6 Teams auf iPads knacken je 3 Schlösser (Werte sortieren, Freundschafts-Memory, Team-Puzzle) und öffnen die Klassen-Truhe nur gemeinsam |
+| [Tiefgang-Runde](tiefgang-runde.html) | Offenes Ankommen: Zufallspaare jede Runde, Fragen mit Tiefgang, Gemeinsamkeiten-Jagd, „Überrasch mich!“; Partner-Check, Punkte vergibt die Klasse per Daumen (4 Teams, Timer) |
 
 ## Musik 5 · Werkstatt Tonarten
 
